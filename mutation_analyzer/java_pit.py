@@ -160,15 +160,18 @@ def parse_surefire(report_dir: Path) -> List[str]:
 
 
 def detect_packages(source_roots: List[Path]) -> List[str]:
-    pkgs = set()
+    """Class filters for PIT. Packaged code -> 'pkg.*'. Default-package code -> exact class names
+    (a bare '*' would match PIT's own classes, which PIT refuses)."""
+    pkgs, names = set(), set()
     for s in source_roots:
         for f in ([s] if s.is_file() else s.rglob("*.java")):
             m = re.search(r"^\s*package\s+([\w.]+)\s*;", f.read_text(encoding="utf-8", errors="replace"), re.M)
-            pkgs.add(m.group(1) if m else "")
-    if "" in pkgs:
-        return ["*"]
+            if m:
+                pkgs.add(m.group(1))
+            else:
+                names.update({f.stem, f.stem + "$*"})
     tops = sorted({".".join(p.split(".")[:2]) if p.count(".") else p for p in pkgs})
-    return [t + ".*" for t in tops]
+    return [t + ".*" for t in tops] + sorted(names)
 
 
 def detect_junit(test_roots: List[Path]) -> int:
@@ -272,7 +275,7 @@ def analyze_java(
     started = time.time()
     junit = detect_junit(test_roots)
     classes = target_classes or detect_packages(src_roots)
-    ttests = target_tests or classes
+    ttests = target_tests or detect_packages(test_roots)
     extra = maven_args or []
     has_pom = (root / "pom.xml").is_file()
 

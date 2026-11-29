@@ -45,6 +45,9 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--maven-args", default="", help='Java: extra Maven arguments, written as --maven-args="-o"')
     r.add_argument("--mvn", default=None, help="Java: path to the mvn executable")
     r.add_argument("--quiet", action="store_true")
+    u = sub.add_parser("ui", help="open the web interface in your browser")
+    u.add_argument("--port", type=int, default=8765)
+    u.add_argument("--no-browser", action="store_true")
     l = sub.add_parser("list", help="show the mutants that would be generated, without running tests")
     l.add_argument("--project", default=".")
     l.add_argument("--source", nargs="+", required=True)
@@ -55,6 +58,10 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv=None) -> int:
     args = build_parser().parse_args(argv)
     try:
+        if args.cmd == "ui":
+            from .ui import serve
+            serve(args.port, not args.no_browser)
+            return 0
         if args.cmd == "list":
             return _list(args)
         return _run(args)

@@ -1,6 +1,6 @@
 ============================= test session starts ==============================
 platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
-rootdir: /home/claude/mtqa
+rootdir: mtqa
 configfile: pytest.ini
 plugins: platformdirs-4.13.5, anyio-4.15.1
 collecting ... collected 94 items
@@ -100,5 +100,5 @@ tests/unit/test_scoring.py::test_hints_cover_every_operator PASSED       [ 97%]
 tests/unit/test_scoring.py::test_summary_counts_exact PASSED             [ 98%]
 tests/unit/test_scoring.py::test_summary_weak_function_order_and_coverage_match PASSED [100%]
 
--------- generated xml file: /home/claude/mtqa/evidence/junit_final.xml --------
+-------- generated xml file: mtqa/evidence/junit_final.xml --------
 ======================== 94 passed in 74.08s (0:01:14) =========================

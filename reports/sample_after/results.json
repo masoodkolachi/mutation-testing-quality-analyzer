@@ -1,6 +1,6 @@
 {
   "meta": {
-    "root": "/home/claude/mtqa/sample_project",
+    "root": "mtqa/sample_project",
     "source": [
       "shop"
     ],

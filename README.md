@@ -120,3 +120,11 @@ python -m mutation_analyzer run --project C:\path\to\java-project --source src/m
 - Useful options: `--target-classes com.shop.*`, `--pit-mutators STRONGER`, `--workers 4`, `--max-mutants 200`, `--maven-args="-o"`, `--mvn <path>`.
 - `NO_COVERAGE` mutants (no test reaches the line) count as survivors, like PIT's own score. `list`, `--operators`, `--fast` and `--no-addopts` are Python-only.
 - Java tests in this repository use a fixture PIT report and a fake Maven, so they run without internet. A real PIT run needs a machine with Maven Central access.
+
+## Web interface (no terminal options needed)
+
+```
+python -m mutation_analyzer ui
+```
+
+Opens http://127.0.0.1:8765 in your browser. Type the project folder, pick the language (or leave it on auto-detect), source and tests folders, press **Run analysis**, then open the dashboard. It works for Python and Java projects and runs only on your own computer.

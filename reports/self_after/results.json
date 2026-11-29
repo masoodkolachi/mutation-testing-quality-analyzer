@@ -1,6 +1,6 @@
 {
   "meta": {
-    "root": "/home/claude/mtqa",
+    "root": "mtqa",
     "source": [
       "mutation_analyzer/scoring.py"
     ],
