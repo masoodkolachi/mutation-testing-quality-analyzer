@@ -1,0 +1,33 @@
+MUTATION TESTING SUMMARY
+============================================================
+Baseline tests         : 56 (all passing)
+Total mutants          : 94
+  killed               : 91
+  survived             : 3
+  timeout              : 0
+  error                : 0
+Valid mutants          : 94
+MUTATION SCORE         : 96.81%
+Line+branch coverage   : 100.0%
+
+By file:
+  shop/inventory.py                 95.24%  (20/21)  coverage 100.0%
+  shop/pricing.py                   97.26%  (71/73)  coverage 100.0%
+
+By operator:
+  CNO Condition negation        100.0%  (10/10)
+  RVR Return value              100.0%  (17/17)
+  CRP Constant replacement      90.91%  (30/33)
+  ROR Relational operator       100.0%  (24/24)
+  AOR Arithmetic operator       100.0%  (9/9)
+  LOR Logical operator          100.0%  (1/1)
+
+Surviving mutants (3):
+  #18   shop/inventory.py:15 [CRP] Inventory.add: raise ValueError('quantity must be positive')  ->  raise ValueError('XXquantity must be positiveXX')
+  #49   shop/pricing.py:11 [CRP] discount_rate: raise ValueError('quantity cannot be negative')  ->  raise ValueError('XXquantity cannot be negativeXX')
+  #58   shop/pricing.py:24 [CRP] line_total: raise ValueError('price cannot be negative')  ->  raise ValueError('XXprice cannot be negativeXX')
+
+Tests that killed no mutant:
+  tests.test_pricing::test_coupon_welcome_runs
+
+Dashboard written to reports/sample_after/report.html

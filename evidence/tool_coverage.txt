@@ -1,0 +1,11 @@
+Name                            Stmts   Miss Branch BrPart  Cover
+-----------------------------------------------------------------
+mutation_analyzer/__init__.py       1      0      0      0   100%
+mutation_analyzer/__main__.py       3      3      0      0     0%
+mutation_analyzer/cli.py           70      7     16      6    85%
+mutation_analyzer/mutators.py     228      4     94      5    97%
+mutation_analyzer/report.py        49      5     14      3    87%
+mutation_analyzer/runner.py       188     17     62      9    90%
+mutation_analyzer/scoring.py       54      0     30      1    99%
+-----------------------------------------------------------------
+TOTAL                             593     36    216     24    93%

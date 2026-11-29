@@ -1,0 +1,55 @@
+MUTATION TESTING SUMMARY
+============================================================
+Baseline tests         : 16 (all passing)
+Total mutants          : 114
+  killed               : 93
+  survived             : 21
+  timeout              : 0
+  error                : 0
+Valid mutants          : 114
+MUTATION SCORE         : 81.58%
+Line+branch coverage   : 98.81%
+
+By file:
+  mutation_analyzer/scoring.py      81.58%  (93/114)  coverage 98.81%
+
+By operator:
+  CRP Constant replacement      76.92%  (60/78)
+  CNO Condition negation         87.5%  (7/8)
+  RVR Return value              100.0%  (4/4)
+  AOR Arithmetic operator       91.67%  (11/12)
+  ROR Relational operator        87.5%  (7/8)
+  LOR Logical operator          100.0%  (4/4)
+
+Surviving mutants (21):
+  #36   mutation_analyzer/scoring.py:32 [AOR] _counts: ... + survived + timeout + error + c['pending'], 'valid': valid,...  ->  ... + survived + timeout + error - c['pending'], 'valid': valid,...
+  #45   mutation_analyzer/scoring.py:32 [CRP] _counts: ...rvived + timeout + error + c['pending'], 'valid': valid, 'killed': ...  ->  ...rvived + timeout + error + c['XXpendingXX'], 'valid': valid, 'killed': ...
+  #52   mutation_analyzer/scoring.py:81 [CNO] summarize: if m.status in ('survived', 'timeout'):  ->  if not m.status in ('survived', 'timeout'):
+  #62   mutation_analyzer/scoring.py:98 [CRP] summarize: ..._file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': ...  ->  ..._file, 'by_operator': by_op, 'XXby_functionXX': by_func, 'weak_functions': ...
+  #78   mutation_analyzer/scoring.py:81 [CRP] summarize: if m.status in ('survived', 'timeout'):  ->  if m.status in ('XXsurvivedXX', 'timeout'):
+  #79   mutation_analyzer/scoring.py:81 [CRP] summarize: if m.status in ('survived', 'timeout'):  ->  if m.status in ('survived', 'XXtimeoutXX'):
+  #83   mutation_analyzer/scoring.py:55 [CRP] summarize: c['name'] = OPERATOR_NAMES.get(key, key)  ->  c['XXnameXX'] = OPERATOR_NAMES.get(key, key)
+  #85   mutation_analyzer/scoring.py:83 [CRP] summarize: survivors.append({'id': m.id, 'file': m.file, 'line...  ->  survivors.append({'XXidXX': m.id, 'file': m.file, 'line...
+  #86   mutation_analyzer/scoring.py:83 [CRP] summarize: ...urvivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'fu...  ->  ...urvivors.append({'id': m.id, 'XXfileXX': m.file, 'line': m.line, 'fu...
+  #87   mutation_analyzer/scoring.py:83 [CRP] summarize: ...{'id': m.id, 'file': m.file, 'line': m.line, 'function': m.funct...  ->  ...{'id': m.id, 'file': m.file, 'XXlineXX': m.line, 'function': m.funct...
+  #88   mutation_analyzer/scoring.py:83 [CRP] summarize: ...le': m.file, 'line': m.line, 'function': m.function, 'operator': m.o...  ->  ...le': m.file, 'line': m.line, 'XXfunctionXX': m.function, 'operator': m.o...
+  #90   mutation_analyzer/scoring.py:84 [CRP] summarize: ...ion, 'operator': m.operator, 'description': m.description, 'original': ...  ->  ...ion, 'operator': m.operator, 'XXdescriptionXX': m.description, 'original': ...
+  #91   mutation_analyzer/scoring.py:85 [CRP] summarize: ...description': m.description, 'original': m.original_line, 'mutated':...  ->  ...description': m.description, 'XXoriginalXX': m.original_line, 'mutated':...
+  #92   mutation_analyzer/scoring.py:85 [CRP] summarize: ...'original': m.original_line, 'mutated': m.mutated_line, 'status': m...  ->  ...'original': m.original_line, 'XXmutatedXX': m.mutated_line, 'status': m...
+  #93   mutation_analyzer/scoring.py:86 [CRP] summarize: ..., 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get...  ->  ..., 'mutated': m.mutated_line, 'XXstatusXX': m.status, 'hint': HINTS.get...
+  #95   mutation_analyzer/scoring.py:90 [ROR] summarize: ...y_func.items() if v['valid'] > 0 and v['score'] < 100), key=...  ->  ...y_func.items() if v['valid'] >= 0 and v['score'] < 100), key=...
+  #101  mutation_analyzer/scoring.py:49 [CRP] summarize: groups['fn', f'{m.file}::{m.function}'].append(m)  ->  groups['XXfnXX', f'{m.file}::{m.function}'].append(m)
+  #108  mutation_analyzer/scoring.py:64 [CRP] summarize: if cf.replace('\\', '/').endswith(f.replace('\\', '/')) or f.endswith(cf):  ->  if cf.replace('\\', '/').endswith(f.replace('XX\\XX', '/')) or f.endswith(cf):
+  #109  mutation_analyzer/scoring.py:64 [CRP] summarize: if cf.replace('\\', '/').endswith(f.replace('\\', '/')) or f.endswith(cf):  ->  if cf.replace('\\', '/').endswith(f.replace('\\', 'XX/XX')) or f.endswith(cf):
+  #113  mutation_analyzer/scoring.py:64 [CRP] summarize: if cf.replace('\\', '/').endswith(f.replace('\\', '/')) or f.endswith(cf):  ->  if cf.replace('XX\\XX', '/').endswith(f.replace('\\', '/')) or f.endswith(cf):
+  #114  mutation_analyzer/scoring.py:64 [CRP] summarize: if cf.replace('\\', '/').endswith(f.replace('\\', '/')) or f.endswith(cf):  ->  if cf.replace('\\', 'XX/XX').endswith(f.replace('\\', '/')) or f.endswith(cf):
+
+Tests that killed no mutant:
+  tests.unit.test_scoring::test_classify[0-False-survived]
+  tests.unit.test_scoring::test_classify[1-False-killed]
+  tests.unit.test_scoring::test_classify[2-False-error]
+  tests.unit.test_scoring::test_classify[5-False-error]
+  tests.unit.test_scoring::test_classify[1-True-timeout]
+  tests.unit.test_scoring::test_classify[0-True-timeout]
+
+Dashboard written to reports/self_after/report.html

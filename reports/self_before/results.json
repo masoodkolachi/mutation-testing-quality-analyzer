@@ -1,0 +1,2614 @@
+{
+  "meta": {
+    "root": "/home/claude/mtqa",
+    "source": [
+      "mutation_analyzer/scoring.py"
+    ],
+    "tests": [
+      "tests/unit/test_scoring.py"
+    ],
+    "operators": "all",
+    "workers": 2,
+    "fast_mode": false,
+    "timeout_seconds": 5.0,
+    "started": "2026-11-22 12:07:02",
+    "elapsed_seconds": 22.71,
+    "generated_mutants": 114,
+    "sampled": false
+  },
+  "baseline": {
+    "duration": 0.337719246000006,
+    "tests": 13,
+    "coverage": {
+      "percent": 86.9,
+      "files": {
+        "mutation_analyzer/scoring.py": {
+          "percent": 86.9,
+          "statements": 54,
+          "missing": 4
+        }
+      }
+    }
+  },
+  "skipped_files": [],
+  "summary": {
+    "overall": {
+      "total": 114,
+      "valid": 114,
+      "killed": 63,
+      "survived": 51,
+      "timeout": 0,
+      "error": 0,
+      "score": 55.26,
+      "score_timeouts_as_killed": 55.26
+    },
+    "by_file": {
+      "mutation_analyzer/scoring.py": {
+        "total": 114,
+        "valid": 114,
+        "killed": 63,
+        "survived": 51,
+        "timeout": 0,
+        "error": 0,
+        "score": 55.26,
+        "score_timeouts_as_killed": 55.26,
+        "coverage": 86.9
+      }
+    },
+    "by_operator": {
+      "CRP": {
+        "total": 78,
+        "valid": 78,
+        "killed": 36,
+        "survived": 42,
+        "timeout": 0,
+        "error": 0,
+        "score": 46.15,
+        "score_timeouts_as_killed": 46.15,
+        "name": "Constant replacement"
+      },
+      "CNO": {
+        "total": 8,
+        "valid": 8,
+        "killed": 6,
+        "survived": 2,
+        "timeout": 0,
+        "error": 0,
+        "score": 75.0,
+        "score_timeouts_as_killed": 75.0,
+        "name": "Condition negation"
+      },
+      "RVR": {
+        "total": 4,
+        "valid": 4,
+        "killed": 4,
+        "survived": 0,
+        "timeout": 0,
+        "error": 0,
+        "score": 100.0,
+        "score_timeouts_as_killed": 100.0,
+        "name": "Return value"
+      },
+      "AOR": {
+        "total": 12,
+        "valid": 12,
+        "killed": 10,
+        "survived": 2,
+        "timeout": 0,
+        "error": 0,
+        "score": 83.33,
+        "score_timeouts_as_killed": 83.33,
+        "name": "Arithmetic operator"
+      },
+      "ROR": {
+        "total": 8,
+        "valid": 8,
+        "killed": 6,
+        "survived": 2,
+        "timeout": 0,
+        "error": 0,
+        "score": 75.0,
+        "score_timeouts_as_killed": 75.0,
+        "name": "Relational operator"
+      },
+      "LOR": {
+        "total": 4,
+        "valid": 4,
+        "killed": 1,
+        "survived": 3,
+        "timeout": 0,
+        "error": 0,
+        "score": 25.0,
+        "score_timeouts_as_killed": 25.0,
+        "name": "Logical operator"
+      }
+    },
+    "by_function": {
+      "mutation_analyzer/scoring.py::<module>": {
+        "total": 12,
+        "valid": 12,
+        "killed": 2,
+        "survived": 10,
+        "timeout": 0,
+        "error": 0,
+        "score": 16.67,
+        "score_timeouts_as_killed": 16.67
+      },
+      "mutation_analyzer/scoring.py::score": {
+        "total": 12,
+        "valid": 12,
+        "killed": 12,
+        "survived": 0,
+        "timeout": 0,
+        "error": 0,
+        "score": 100.0,
+        "score_timeouts_as_killed": 100.0
+      },
+      "mutation_analyzer/scoring.py::_counts": {
+        "total": 22,
+        "valid": 22,
+        "killed": 15,
+        "survived": 7,
+        "timeout": 0,
+        "error": 0,
+        "score": 68.18,
+        "score_timeouts_as_killed": 68.18
+      },
+      "mutation_analyzer/scoring.py::summarize": {
+        "total": 68,
+        "valid": 68,
+        "killed": 34,
+        "survived": 34,
+        "timeout": 0,
+        "error": 0,
+        "score": 50.0,
+        "score_timeouts_as_killed": 50.0
+      }
+    },
+    "weak_functions": [
+      {
+        "function": "mutation_analyzer/scoring.py::<module>",
+        "total": 12,
+        "valid": 12,
+        "killed": 2,
+        "survived": 10,
+        "timeout": 0,
+        "error": 0,
+        "score": 16.67,
+        "score_timeouts_as_killed": 16.67
+      },
+      {
+        "function": "mutation_analyzer/scoring.py::summarize",
+        "total": 68,
+        "valid": 68,
+        "killed": 34,
+        "survived": 34,
+        "timeout": 0,
+        "error": 0,
+        "score": 50.0,
+        "score_timeouts_as_killed": 50.0
+      },
+      {
+        "function": "mutation_analyzer/scoring.py::_counts",
+        "total": 22,
+        "valid": 22,
+        "killed": 15,
+        "survived": 7,
+        "timeout": 0,
+        "error": 0,
+        "score": 68.18,
+        "score_timeouts_as_killed": 68.18
+      }
+    ],
+    "test_kills": {
+      "tests.unit.test_scoring::test_summarize_groups_and_weak_tests": 49,
+      "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed": 33,
+      "tests.unit.test_scoring::test_score_formula": 7,
+      "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]": 7,
+      "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]": 6,
+      "tests.unit.test_scoring::test_score_boundaries[0-0-0-0.0]": 5,
+      "tests.unit.test_scoring::test_score_boundaries[0-10-0-0.0]": 2
+    },
+    "tests_that_killed_nothing": [
+      "tests.unit.test_scoring::test_classify[0-False-survived]",
+      "tests.unit.test_scoring::test_classify[1-False-killed]",
+      "tests.unit.test_scoring::test_classify[2-False-error]",
+      "tests.unit.test_scoring::test_classify[5-False-error]",
+      "tests.unit.test_scoring::test_classify[1-True-timeout]",
+      "tests.unit.test_scoring::test_classify[0-True-timeout]"
+    ],
+    "survivors": [
+      {
+        "id": 1,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 10,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'AOR' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'XXAORXX': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 3,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 12,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'LOR' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'XXLORXX': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 4,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 13,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'CNO' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'XXCNOXX': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 5,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 14,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'RVR' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'XXRVRXX': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 7,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 10,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'XXCheck the exact arithmetic result with a value where + and - (or * and /) give different answers.XX', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 8,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 11,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'XXAdd boundary tests: the value just below, exactly on, and just above the comparison limit.XX', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 9,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 12,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'Add a case where only one of the two conditions is true, and one where only the other is true.' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'XXAdd a case where only one of the two conditions is true, and one where only the other is true.XX', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 10,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 13,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'Add a test that takes the other branch of this condition and asserts on what happens there.' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'XXAdd a test that takes the other branch of this condition and asserts on what happens there.XX', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 11,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 14,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'Assert on the returned value itself, not only that the call did not crash.' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'XXAssert on the returned value itself, not only that the call did not crash.XX', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 12,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 15,
+        "function": "<module>",
+        "operator": "CRP",
+        "description": "change string 'Use inputs that depend on this constant so a changed value gives a different result.' to 'XX...XX'",
+        "original": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+        "mutated": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'XXUse inputs that depend on this constant so a changed value gives a different result.XX'}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 32,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 34,
+        "function": "_counts",
+        "operator": "CRP",
+        "description": "change string 'timeout' to 'XX...XX'",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'XXtimeoutXX': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 33,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 34,
+        "function": "_counts",
+        "operator": "CRP",
+        "description": "change string 'error' to 'XX...XX'",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'XXerrorXX': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 35,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 36,
+        "function": "_counts",
+        "operator": "CRP",
+        "description": "change string 'score_timeouts_as_killed' to 'XX...XX'",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'XXscore_timeouts_as_killedXX': score(killed + timeout, survived, 0)}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 36,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 32,
+        "function": "_counts",
+        "operator": "AOR",
+        "description": "replace + with -",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error - c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "status": "survived",
+        "hint": "Check the exact arithmetic result with a value where + and - (or * and /) give different answers."
+      },
+      {
+        "id": 42,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 36,
+        "function": "_counts",
+        "operator": "AOR",
+        "description": "replace + with -",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed - timeout, survived, 0)}",
+        "status": "survived",
+        "hint": "Check the exact arithmetic result with a value where + and - (or * and /) give different answers."
+      },
+      {
+        "id": 43,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 36,
+        "function": "_counts",
+        "operator": "CRP",
+        "description": "change constant 0 to 1",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 1)}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 45,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 32,
+        "function": "_counts",
+        "operator": "CRP",
+        "description": "change string 'pending' to 'XX...XX'",
+        "original": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "mutated": "return {'total': killed + survived + timeout + error + c['XXpendingXX'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 52,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 81,
+        "function": "summarize",
+        "operator": "CNO",
+        "description": "negate the condition",
+        "original": "if m.status in ('survived', 'timeout'):",
+        "mutated": "if not m.status in ('survived', 'timeout'):",
+        "status": "survived",
+        "hint": "Add a test that takes the other branch of this condition and asserts on what happens there."
+      },
+      {
+        "id": 56,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 60,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'coverage' to 'XX...XX'",
+        "original": "cov = (result.get('baseline') or {}).get('coverage')",
+        "mutated": "cov = (result.get('baseline') or {}).get('XXcoverageXX')",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 62,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 98,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'by_function' to 'XX...XX'",
+        "original": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+        "mutated": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'XXby_functionXX': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 67,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 103,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'coverage_percent' to 'XX...XX'",
+        "original": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+        "mutated": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'XXcoverage_percentXX': cov['percent'] if cov else None}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 71,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 60,
+        "function": "summarize",
+        "operator": "LOR",
+        "description": "replace or with and",
+        "original": "cov = (result.get('baseline') or {}).get('coverage')",
+        "mutated": "cov = (result.get('baseline') and {}).get('coverage')",
+        "status": "survived",
+        "hint": "Add a case where only one of the two conditions is true, and one where only the other is true."
+      },
+      {
+        "id": 72,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 64,
+        "function": "summarize",
+        "operator": "CNO",
+        "description": "negate the condition",
+        "original": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "mutated": "if not (cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf)):",
+        "status": "survived",
+        "hint": "Add a test that takes the other branch of this condition and asserts on what happens there."
+      },
+      {
+        "id": 77,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 64,
+        "function": "summarize",
+        "operator": "LOR",
+        "description": "replace or with and",
+        "original": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "mutated": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) and f.endswith(cf):",
+        "status": "survived",
+        "hint": "Add a case where only one of the two conditions is true, and one where only the other is true."
+      },
+      {
+        "id": 78,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 81,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'survived' to 'XX...XX'",
+        "original": "if m.status in ('survived', 'timeout'):",
+        "mutated": "if m.status in ('XXsurvivedXX', 'timeout'):",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 79,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 81,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'timeout' to 'XX...XX'",
+        "original": "if m.status in ('survived', 'timeout'):",
+        "mutated": "if m.status in ('survived', 'XXtimeoutXX'):",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 80,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 90,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'function' to 'XX...XX'",
+        "original": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "mutated": "weak_funcs = sorted(({'XXfunctionXX': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 81,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 90,
+        "function": "summarize",
+        "operator": "LOR",
+        "description": "replace and with or",
+        "original": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "mutated": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 or v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "status": "survived",
+        "hint": "Add a case where only one of the two conditions is true, and one where only the other is true."
+      },
+      {
+        "id": 82,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 103,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'percent' to 'XX...XX'",
+        "original": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+        "mutated": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['XXpercentXX'] if cov else None}",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 83,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 55,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'name' to 'XX...XX'",
+        "original": "c['name'] = OPERATOR_NAMES.get(key, key)",
+        "mutated": "c['XXnameXX'] = OPERATOR_NAMES.get(key, key)",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 84,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 60,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'baseline' to 'XX...XX'",
+        "original": "cov = (result.get('baseline') or {}).get('coverage')",
+        "mutated": "cov = (result.get('XXbaselineXX') or {}).get('coverage')",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 85,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 83,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'id' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'XXidXX': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 86,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 83,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'file' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'XXfileXX': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 87,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 83,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'line' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'file': m.file, 'XXlineXX': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 88,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 83,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'function' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'XXfunctionXX': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 90,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 84,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'description' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'XXdescriptionXX': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 91,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 85,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'original' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'XXoriginalXX': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 92,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 85,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'mutated' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'XXmutatedXX': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 93,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 86,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'status' to 'XX...XX'",
+        "original": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "mutated": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'XXstatusXX': m.status, 'hint': HINTS.get(m.operator, '')})",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 95,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 90,
+        "function": "summarize",
+        "operator": "ROR",
+        "description": "replace > with >=",
+        "original": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "mutated": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] >= 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "status": "survived",
+        "hint": "Add boundary tests: the value just below, exactly on, and just above the comparison limit."
+      },
+      {
+        "id": 97,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 90,
+        "function": "summarize",
+        "operator": "ROR",
+        "description": "replace < with <=",
+        "original": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "mutated": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] <= 100), key=lambda d: (d['score'], -d['survived']))",
+        "status": "survived",
+        "hint": "Add boundary tests: the value just below, exactly on, and just above the comparison limit."
+      },
+      {
+        "id": 101,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 49,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'fn' to 'XX...XX'",
+        "original": "groups['fn', f'{m.file}::{m.function}'].append(m)",
+        "mutated": "groups['XXfnXX', f'{m.file}::{m.function}'].append(m)",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 102,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 63,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'files' to 'XX...XX'",
+        "original": "for cf, info in cov['files'].items():",
+        "mutated": "for cf, info in cov['XXfilesXX'].items():",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 103,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 65,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'coverage' to 'XX...XX'",
+        "original": "c['coverage'] = info['percent']",
+        "mutated": "c['XXcoverageXX'] = info['percent']",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 104,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 65,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string 'percent' to 'XX...XX'",
+        "original": "c['coverage'] = info['percent']",
+        "mutated": "c['coverage'] = info['XXpercentXX']",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 105,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 90,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change constant 0 to 1",
+        "original": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "mutated": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 1 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 106,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 90,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change constant 100 to 101",
+        "original": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+        "mutated": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 101), key=lambda d: (d['score'], -d['survived']))",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 108,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 64,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string '\\\\' to 'XX...XX'",
+        "original": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "mutated": "if cf.replace('\\\\', '/').endswith(f.replace('XX\\\\XX', '/')) or f.endswith(cf):",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 109,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 64,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string '/' to 'XX...XX'",
+        "original": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "mutated": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', 'XX/XX')) or f.endswith(cf):",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 113,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 64,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string '\\\\' to 'XX...XX'",
+        "original": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "mutated": "if cf.replace('XX\\\\XX', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      },
+      {
+        "id": 114,
+        "file": "mutation_analyzer/scoring.py",
+        "line": 64,
+        "function": "summarize",
+        "operator": "CRP",
+        "description": "change string '/' to 'XX...XX'",
+        "original": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "mutated": "if cf.replace('\\\\', 'XX/XX').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+        "status": "survived",
+        "hint": "Use inputs that depend on this constant so a changed value gives a different result."
+      }
+    ],
+    "coverage_percent": 86.9
+  },
+  "hints": {
+    "AOR": "Check the exact arithmetic result with a value where + and - (or * and /) give different answers.",
+    "ROR": "Add boundary tests: the value just below, exactly on, and just above the comparison limit.",
+    "LOR": "Add a case where only one of the two conditions is true, and one where only the other is true.",
+    "CNO": "Add a test that takes the other branch of this condition and asserts on what happens there.",
+    "RVR": "Assert on the returned value itself, not only that the call did not crash.",
+    "CRP": "Use inputs that depend on this constant so a changed value gives a different result."
+  },
+  "mutants": [
+    {
+      "id": 1,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 10,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'AOR' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'XXAORXX': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.37,
+      "detail": ""
+    },
+    {
+      "id": 2,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 11,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'ROR' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'XXRORXX': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.354,
+      "detail": ""
+    },
+    {
+      "id": 3,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 12,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'LOR' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'XXLORXX': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.366,
+      "detail": ""
+    },
+    {
+      "id": 4,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 13,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'CNO' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'XXCNOXX': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.334,
+      "detail": ""
+    },
+    {
+      "id": 5,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 14,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'RVR' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'XXRVRXX': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.341,
+      "detail": ""
+    },
+    {
+      "id": 6,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 15,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'CRP' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'XXCRPXX': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.305,
+      "detail": ""
+    },
+    {
+      "id": 7,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 10,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'XXCheck the exact arithmetic result with a value where + and - (or * and /) give different answers.XX', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.303,
+      "detail": ""
+    },
+    {
+      "id": 8,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 11,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'XXAdd boundary tests: the value just below, exactly on, and just above the comparison limit.XX', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.364,
+      "detail": ""
+    },
+    {
+      "id": 9,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 12,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'Add a case where only one of the two conditions is true, and one where only the other is true.' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'XXAdd a case where only one of the two conditions is true, and one where only the other is true.XX', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.307,
+      "detail": ""
+    },
+    {
+      "id": 10,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 13,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'Add a test that takes the other branch of this condition and asserts on what happens there.' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'XXAdd a test that takes the other branch of this condition and asserts on what happens there.XX', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.44,
+      "detail": ""
+    },
+    {
+      "id": 11,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 14,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'Assert on the returned value itself, not only that the call did not crash.' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'XXAssert on the returned value itself, not only that the call did not crash.XX', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.379,
+      "detail": ""
+    },
+    {
+      "id": 12,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 15,
+      "function": "<module>",
+      "operator": "CRP",
+      "description": "change string 'Use inputs that depend on this constant so a changed value gives a different result.' to 'XX...XX'",
+      "original_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'Use inputs that depend on this constant so a changed value gives a different result.'}",
+      "mutated_line": "HINTS = {'AOR': 'Check the exact arithmetic result with a value where + and - (or * and /) give different answers.', 'ROR': 'Add boundary tests: the value just below, exactly on, and just above the comparison limit.', 'LOR': 'Add a case where only one of the two conditions is true, and one where only the other is true.', 'CNO': 'Add a test that takes the other branch of this condition and asserts on what happens there.', 'RVR': 'Assert on the returned value itself, not only that the call did not crash.', 'CRP': 'XXUse inputs that depend on this constant so a changed value gives a different result.XX'}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.441,
+      "detail": ""
+    },
+    {
+      "id": 13,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 22,
+      "function": "score",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "if valid == 0:",
+      "mutated_line": "if not valid == 0:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[0-0-0-0.0]",
+        "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]",
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.318,
+      "detail": ""
+    },
+    {
+      "id": 14,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 24,
+      "function": "score",
+      "operator": "RVR",
+      "description": "return None instead of the computed value",
+      "original_line": "return round(100.0 * killed / valid, 2)",
+      "mutated_line": "return None",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]",
+        "tests.unit.test_scoring::test_score_boundaries[0-10-0-0.0]",
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.352,
+      "detail": ""
+    },
+    {
+      "id": 15,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 21,
+      "function": "score",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "valid = killed + survived + timeout",
+      "mutated_line": "valid = killed + survived - timeout",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.341,
+      "detail": ""
+    },
+    {
+      "id": 16,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 22,
+      "function": "score",
+      "operator": "ROR",
+      "description": "replace == with !=",
+      "original_line": "if valid == 0:",
+      "mutated_line": "if valid != 0:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[0-0-0-0.0]",
+        "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]",
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.402,
+      "detail": ""
+    },
+    {
+      "id": 17,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 23,
+      "function": "score",
+      "operator": "RVR",
+      "description": "return None instead of the computed value",
+      "original_line": "return 0.0",
+      "mutated_line": "return None",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_boundaries[0-0-0-0.0]"
+      ],
+      "duration": 0.447,
+      "detail": ""
+    },
+    {
+      "id": 18,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 21,
+      "function": "score",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "valid = killed + survived + timeout",
+      "mutated_line": "valid = killed - survived + timeout",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.354,
+      "detail": ""
+    },
+    {
+      "id": 19,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 22,
+      "function": "score",
+      "operator": "CRP",
+      "description": "change constant 0 to 1",
+      "original_line": "if valid == 0:",
+      "mutated_line": "if valid == 1:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_boundaries[0-0-0-0.0]"
+      ],
+      "duration": 0.456,
+      "detail": ""
+    },
+    {
+      "id": 20,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 23,
+      "function": "score",
+      "operator": "CRP",
+      "description": "change constant 0.0 to 1.0",
+      "original_line": "return 0.0",
+      "mutated_line": "return 1.0",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_boundaries[0-0-0-0.0]"
+      ],
+      "duration": 0.384,
+      "detail": ""
+    },
+    {
+      "id": 21,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 24,
+      "function": "score",
+      "operator": "AOR",
+      "description": "replace / with *",
+      "original_line": "return round(100.0 * killed / valid, 2)",
+      "mutated_line": "return round(100.0 * killed * valid, 2)",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]",
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.457,
+      "detail": ""
+    },
+    {
+      "id": 22,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 24,
+      "function": "score",
+      "operator": "CRP",
+      "description": "change constant 2 to 3",
+      "original_line": "return round(100.0 * killed / valid, 2)",
+      "mutated_line": "return round(100.0 * killed / valid, 3)",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.333,
+      "detail": ""
+    },
+    {
+      "id": 23,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 24,
+      "function": "score",
+      "operator": "AOR",
+      "description": "replace * with /",
+      "original_line": "return round(100.0 * killed / valid, 2)",
+      "mutated_line": "return round(100.0 / killed / valid, 2)",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]",
+        "tests.unit.test_scoring::test_score_boundaries[0-10-0-0.0]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.452,
+      "detail": ""
+    },
+    {
+      "id": 24,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 24,
+      "function": "score",
+      "operator": "CRP",
+      "description": "change constant 100.0 to 101.0",
+      "original_line": "return round(100.0 * killed / valid, 2)",
+      "mutated_line": "return round(101.0 * killed / valid, 2)",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_score_formula",
+        "tests.unit.test_scoring::test_score_boundaries[10-0-0-100.0]",
+        "tests.unit.test_scoring::test_score_boundaries[1-2-0-33.33]",
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.311,
+      "detail": ""
+    },
+    {
+      "id": 25,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 31,
+      "function": "_counts",
+      "operator": "RVR",
+      "description": "return None instead of the computed value",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return None",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.311,
+      "detail": ""
+    },
+    {
+      "id": 26,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 30,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "valid = killed + survived + timeout",
+      "mutated_line": "valid = killed + survived - timeout",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.453,
+      "detail": ""
+    },
+    {
+      "id": 27,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 30,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "valid = killed + survived + timeout",
+      "mutated_line": "valid = killed - survived + timeout",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.374,
+      "detail": ""
+    },
+    {
+      "id": 28,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 32,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'total' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'XXtotalXX': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.322,
+      "detail": ""
+    },
+    {
+      "id": 29,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 33,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'valid' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'XXvalidXX': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.322,
+      "detail": ""
+    },
+    {
+      "id": 30,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 33,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'killed' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'XXkilledXX': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.313,
+      "detail": ""
+    },
+    {
+      "id": 31,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 33,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'survived' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'XXsurvivedXX': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.307,
+      "detail": ""
+    },
+    {
+      "id": 32,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 34,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'timeout' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'XXtimeoutXX': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.413,
+      "detail": ""
+    },
+    {
+      "id": 33,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 34,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'error' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'XXerrorXX': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.389,
+      "detail": ""
+    },
+    {
+      "id": 34,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 35,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'score' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'XXscoreXX': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.332,
+      "detail": ""
+    },
+    {
+      "id": 35,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 36,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'score_timeouts_as_killed' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'XXscore_timeouts_as_killedXX': score(killed + timeout, survived, 0)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.399,
+      "detail": ""
+    },
+    {
+      "id": 36,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 32,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error - c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.33,
+      "detail": ""
+    },
+    {
+      "id": 37,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 29,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'killed' to 'XX...XX'",
+      "original_line": "killed, survived, timeout, error = (c['killed'], c['survived'], c['timeout'], c['error'])",
+      "mutated_line": "killed, survived, timeout, error = (c['XXkilledXX'], c['survived'], c['timeout'], c['error'])",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.44,
+      "detail": ""
+    },
+    {
+      "id": 38,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 29,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'survived' to 'XX...XX'",
+      "original_line": "killed, survived, timeout, error = (c['killed'], c['survived'], c['timeout'], c['error'])",
+      "mutated_line": "killed, survived, timeout, error = (c['killed'], c['XXsurvivedXX'], c['timeout'], c['error'])",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.357,
+      "detail": ""
+    },
+    {
+      "id": 39,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 29,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'timeout' to 'XX...XX'",
+      "original_line": "killed, survived, timeout, error = (c['killed'], c['survived'], c['timeout'], c['error'])",
+      "mutated_line": "killed, survived, timeout, error = (c['killed'], c['survived'], c['XXtimeoutXX'], c['error'])",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.332,
+      "detail": ""
+    },
+    {
+      "id": 40,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 29,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'error' to 'XX...XX'",
+      "original_line": "killed, survived, timeout, error = (c['killed'], c['survived'], c['timeout'], c['error'])",
+      "mutated_line": "killed, survived, timeout, error = (c['killed'], c['survived'], c['timeout'], c['XXerrorXX'])",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.338,
+      "detail": ""
+    },
+    {
+      "id": 41,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 32,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout - error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.421,
+      "detail": ""
+    },
+    {
+      "id": 42,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 36,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed - timeout, survived, 0)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.353,
+      "detail": ""
+    },
+    {
+      "id": 43,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 36,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change constant 0 to 1",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 1)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.409,
+      "detail": ""
+    },
+    {
+      "id": 44,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 32,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived - timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.371,
+      "detail": ""
+    },
+    {
+      "id": 45,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 32,
+      "function": "_counts",
+      "operator": "CRP",
+      "description": "change string 'pending' to 'XX...XX'",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed + survived + timeout + error + c['XXpendingXX'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.394,
+      "detail": ""
+    },
+    {
+      "id": 46,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 32,
+      "function": "_counts",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "return {'total': killed + survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "mutated_line": "return {'total': killed - survived + timeout + error + c['pending'], 'valid': valid, 'killed': killed, 'survived': survived, 'timeout': timeout, 'error': error, 'score': score(killed, survived, timeout), 'score_timeouts_as_killed': score(killed + timeout, survived, 0)}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.351,
+      "detail": ""
+    },
+    {
+      "id": 47,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 61,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "if cov:",
+      "mutated_line": "if not cov:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.31,
+      "detail": ""
+    },
+    {
+      "id": 48,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 94,
+      "function": "summarize",
+      "operator": "RVR",
+      "description": "return None instead of the computed value",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return None",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.401,
+      "detail": ""
+    },
+    {
+      "id": 49,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 52,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "if kind == 'f':",
+      "mutated_line": "if not kind == 'f':",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.333,
+      "detail": ""
+    },
+    {
+      "id": 50,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 74,
+      "function": "summarize",
+      "operator": "LOR",
+      "description": "replace or with and",
+      "original_line": "all_tests = result.get('all_tests') or []",
+      "mutated_line": "all_tests = result.get('all_tests') and []",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.394,
+      "detail": ""
+    },
+    {
+      "id": 51,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 76,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "if kills[t] == 0:",
+      "mutated_line": "if not kills[t] == 0:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.343,
+      "detail": ""
+    },
+    {
+      "id": 52,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 81,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "if m.status in ('survived', 'timeout'):",
+      "mutated_line": "if not m.status in ('survived', 'timeout'):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.315,
+      "detail": ""
+    },
+    {
+      "id": 53,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 41,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'mutants' to 'XX...XX'",
+      "original_line": "mutants = result['mutants']",
+      "mutated_line": "mutants = result['XXmutantsXX']",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.31,
+      "detail": ""
+    },
+    {
+      "id": 54,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 52,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace == with !=",
+      "original_line": "if kind == 'f':",
+      "mutated_line": "if kind != 'f':",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.334,
+      "detail": ""
+    },
+    {
+      "id": 55,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 54,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "elif kind == 'o':",
+      "mutated_line": "elif not kind == 'o':",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.442,
+      "detail": ""
+    },
+    {
+      "id": 56,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 60,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'coverage' to 'XX...XX'",
+      "original_line": "cov = (result.get('baseline') or {}).get('coverage')",
+      "mutated_line": "cov = (result.get('baseline') or {}).get('XXcoverageXX')",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.357,
+      "detail": ""
+    },
+    {
+      "id": 57,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 71,
+      "function": "summarize",
+      "operator": "AOR",
+      "description": "replace + with -",
+      "original_line": "kills[t] += 1",
+      "mutated_line": "kills[t] -= 1",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.382,
+      "detail": ""
+    },
+    {
+      "id": 58,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 76,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace == with !=",
+      "original_line": "if kills[t] == 0:",
+      "mutated_line": "if kills[t] != 0:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.308,
+      "detail": ""
+    },
+    {
+      "id": 59,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 95,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'overall' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'XXoverallXX': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed"
+      ],
+      "duration": 0.399,
+      "detail": ""
+    },
+    {
+      "id": 60,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 96,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'by_file' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'XXby_fileXX': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.307,
+      "detail": ""
+    },
+    {
+      "id": 61,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 97,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'by_operator' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'XXby_operatorXX': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.305,
+      "detail": ""
+    },
+    {
+      "id": 62,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 98,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'by_function' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'XXby_functionXX': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.341,
+      "detail": ""
+    },
+    {
+      "id": 63,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 99,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'weak_functions' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'XXweak_functionsXX': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.313,
+      "detail": ""
+    },
+    {
+      "id": 64,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 100,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'test_kills' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'XXtest_killsXX': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.378,
+      "detail": ""
+    },
+    {
+      "id": 65,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 101,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'tests_that_killed_nothing' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'XXtests_that_killed_nothingXX': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.311,
+      "detail": ""
+    },
+    {
+      "id": 66,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 102,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'survivors' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'XXsurvivorsXX': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.307,
+      "detail": ""
+    },
+    {
+      "id": 67,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 103,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'coverage_percent' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'XXcoverage_percentXX': cov['percent'] if cov else None}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.31,
+      "detail": ""
+    },
+    {
+      "id": 68,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 103,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if not cov else None}",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.303,
+      "detail": ""
+    },
+    {
+      "id": 69,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 52,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'f' to 'XX...XX'",
+      "original_line": "if kind == 'f':",
+      "mutated_line": "if kind == 'XXfXX':",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.341,
+      "detail": ""
+    },
+    {
+      "id": 70,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 54,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace == with !=",
+      "original_line": "elif kind == 'o':",
+      "mutated_line": "elif kind != 'o':",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.372,
+      "detail": ""
+    },
+    {
+      "id": 71,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 60,
+      "function": "summarize",
+      "operator": "LOR",
+      "description": "replace or with and",
+      "original_line": "cov = (result.get('baseline') or {}).get('coverage')",
+      "mutated_line": "cov = (result.get('baseline') and {}).get('coverage')",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.335,
+      "detail": ""
+    },
+    {
+      "id": 72,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 64,
+      "function": "summarize",
+      "operator": "CNO",
+      "description": "negate the condition",
+      "original_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "mutated_line": "if not (cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf)):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.338,
+      "detail": ""
+    },
+    {
+      "id": 73,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 71,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change constant 1 to 2",
+      "original_line": "kills[t] += 1",
+      "mutated_line": "kills[t] += 2",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.45,
+      "detail": ""
+    },
+    {
+      "id": 74,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 74,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'all_tests' to 'XX...XX'",
+      "original_line": "all_tests = result.get('all_tests') or []",
+      "mutated_line": "all_tests = result.get('XXall_testsXX') or []",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.329,
+      "detail": ""
+    },
+    {
+      "id": 75,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 76,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change constant 0 to 1",
+      "original_line": "if kills[t] == 0:",
+      "mutated_line": "if kills[t] == 1:",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.459,
+      "detail": ""
+    },
+    {
+      "id": 76,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 54,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'o' to 'XX...XX'",
+      "original_line": "elif kind == 'o':",
+      "mutated_line": "elif kind == 'XXoXX':",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.32,
+      "detail": ""
+    },
+    {
+      "id": 77,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 64,
+      "function": "summarize",
+      "operator": "LOR",
+      "description": "replace or with and",
+      "original_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "mutated_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) and f.endswith(cf):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.352,
+      "detail": ""
+    },
+    {
+      "id": 78,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 81,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'survived' to 'XX...XX'",
+      "original_line": "if m.status in ('survived', 'timeout'):",
+      "mutated_line": "if m.status in ('XXsurvivedXX', 'timeout'):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.45,
+      "detail": ""
+    },
+    {
+      "id": 79,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 81,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'timeout' to 'XX...XX'",
+      "original_line": "if m.status in ('survived', 'timeout'):",
+      "mutated_line": "if m.status in ('survived', 'XXtimeoutXX'):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.353,
+      "detail": ""
+    },
+    {
+      "id": 80,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'function' to 'XX...XX'",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'XXfunctionXX': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.349,
+      "detail": ""
+    },
+    {
+      "id": 81,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "LOR",
+      "description": "replace and with or",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 or v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.327,
+      "detail": ""
+    },
+    {
+      "id": 82,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 103,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'percent' to 'XX...XX'",
+      "original_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['percent'] if cov else None}",
+      "mutated_line": "return {'overall': overall, 'by_file': by_file, 'by_operator': by_op, 'by_function': by_func, 'weak_functions': weak_funcs, 'test_kills': dict(kills.most_common()), 'tests_that_killed_nothing': weak_tests, 'survivors': survivors, 'coverage_percent': cov['XXpercentXX'] if cov else None}",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.459,
+      "detail": ""
+    },
+    {
+      "id": 83,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 55,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'name' to 'XX...XX'",
+      "original_line": "c['name'] = OPERATOR_NAMES.get(key, key)",
+      "mutated_line": "c['XXnameXX'] = OPERATOR_NAMES.get(key, key)",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.323,
+      "detail": ""
+    },
+    {
+      "id": 84,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 60,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'baseline' to 'XX...XX'",
+      "original_line": "cov = (result.get('baseline') or {}).get('coverage')",
+      "mutated_line": "cov = (result.get('XXbaselineXX') or {}).get('coverage')",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.458,
+      "detail": ""
+    },
+    {
+      "id": 85,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 83,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'id' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'XXidXX': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.438,
+      "detail": ""
+    },
+    {
+      "id": 86,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 83,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'file' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'XXfileXX': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.453,
+      "detail": ""
+    },
+    {
+      "id": 87,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 83,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'line' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'XXlineXX': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.463,
+      "detail": ""
+    },
+    {
+      "id": 88,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 83,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'function' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'XXfunctionXX': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.454,
+      "detail": ""
+    },
+    {
+      "id": 89,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 84,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'operator' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'XXoperatorXX': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.464,
+      "detail": ""
+    },
+    {
+      "id": 90,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 84,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'description' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'XXdescriptionXX': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.455,
+      "detail": ""
+    },
+    {
+      "id": 91,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 85,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'original' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'XXoriginalXX': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.466,
+      "detail": ""
+    },
+    {
+      "id": 92,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 85,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'mutated' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'XXmutatedXX': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.424,
+      "detail": ""
+    },
+    {
+      "id": 93,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 86,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'status' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'XXstatusXX': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.453,
+      "detail": ""
+    },
+    {
+      "id": 94,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 86,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'hint' to 'XX...XX'",
+      "original_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'hint': HINTS.get(m.operator, '')})",
+      "mutated_line": "survivors.append({'id': m.id, 'file': m.file, 'line': m.line, 'function': m.function, 'operator': m.operator, 'description': m.description, 'original': m.original_line, 'mutated': m.mutated_line, 'status': m.status, 'XXhintXX': HINTS.get(m.operator, '')})",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.456,
+      "detail": ""
+    },
+    {
+      "id": 95,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace > with >=",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] >= 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.463,
+      "detail": ""
+    },
+    {
+      "id": 96,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace > with <=",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] <= 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.446,
+      "detail": ""
+    },
+    {
+      "id": 97,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace < with <=",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] <= 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.406,
+      "detail": ""
+    },
+    {
+      "id": 98,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "ROR",
+      "description": "replace < with >=",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] >= 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.455,
+      "detail": ""
+    },
+    {
+      "id": 99,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 47,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'f' to 'XX...XX'",
+      "original_line": "groups['f', m.file].append(m)",
+      "mutated_line": "groups['XXfXX', m.file].append(m)",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.337,
+      "detail": ""
+    },
+    {
+      "id": 100,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 48,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'o' to 'XX...XX'",
+      "original_line": "groups['o', m.operator].append(m)",
+      "mutated_line": "groups['XXoXX', m.operator].append(m)",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.338,
+      "detail": ""
+    },
+    {
+      "id": 101,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 49,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'fn' to 'XX...XX'",
+      "original_line": "groups['fn', f'{m.file}::{m.function}'].append(m)",
+      "mutated_line": "groups['XXfnXX', f'{m.file}::{m.function}'].append(m)",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.45,
+      "detail": ""
+    },
+    {
+      "id": 102,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 63,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'files' to 'XX...XX'",
+      "original_line": "for cf, info in cov['files'].items():",
+      "mutated_line": "for cf, info in cov['XXfilesXX'].items():",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.381,
+      "detail": ""
+    },
+    {
+      "id": 103,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 65,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'coverage' to 'XX...XX'",
+      "original_line": "c['coverage'] = info['percent']",
+      "mutated_line": "c['XXcoverageXX'] = info['percent']",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.396,
+      "detail": ""
+    },
+    {
+      "id": 104,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 65,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'percent' to 'XX...XX'",
+      "original_line": "c['coverage'] = info['percent']",
+      "mutated_line": "c['coverage'] = info['XXpercentXX']",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.439,
+      "detail": ""
+    },
+    {
+      "id": 105,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change constant 0 to 1",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 1 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.342,
+      "detail": ""
+    },
+    {
+      "id": 106,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change constant 100 to 101",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 101), key=lambda d: (d['score'], -d['survived']))",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.432,
+      "detail": ""
+    },
+    {
+      "id": 107,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 91,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'score' to 'XX...XX'",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['XXscoreXX'], -d['survived']))",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.397,
+      "detail": ""
+    },
+    {
+      "id": 108,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 64,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string '\\\\' to 'XX...XX'",
+      "original_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "mutated_line": "if cf.replace('\\\\', '/').endswith(f.replace('XX\\\\XX', '/')) or f.endswith(cf):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.418,
+      "detail": ""
+    },
+    {
+      "id": 109,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 64,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string '/' to 'XX...XX'",
+      "original_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "mutated_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', 'XX/XX')) or f.endswith(cf):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.319,
+      "detail": ""
+    },
+    {
+      "id": 110,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'valid' to 'XX...XX'",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['XXvalidXX'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.375,
+      "detail": ""
+    },
+    {
+      "id": 111,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 90,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'score' to 'XX...XX'",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['XXscoreXX'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.447,
+      "detail": ""
+    },
+    {
+      "id": 112,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 91,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string 'survived' to 'XX...XX'",
+      "original_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['survived']))",
+      "mutated_line": "weak_funcs = sorted(({'function': k, **v} for k, v in by_func.items() if v['valid'] > 0 and v['score'] < 100), key=lambda d: (d['score'], -d['XXsurvivedXX']))",
+      "status": "killed",
+      "killed_by": [
+        "tests.unit.test_scoring::test_errors_excluded_timeouts_not_killed",
+        "tests.unit.test_scoring::test_summarize_groups_and_weak_tests"
+      ],
+      "duration": 0.31,
+      "detail": ""
+    },
+    {
+      "id": 113,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 64,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string '\\\\' to 'XX...XX'",
+      "original_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "mutated_line": "if cf.replace('XX\\\\XX', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.39,
+      "detail": ""
+    },
+    {
+      "id": 114,
+      "file": "mutation_analyzer/scoring.py",
+      "line": 64,
+      "function": "summarize",
+      "operator": "CRP",
+      "description": "change string '/' to 'XX...XX'",
+      "original_line": "if cf.replace('\\\\', '/').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "mutated_line": "if cf.replace('\\\\', 'XX/XX').endswith(f.replace('\\\\', '/')) or f.endswith(cf):",
+      "status": "survived",
+      "killed_by": [],
+      "duration": 0.323,
+      "detail": ""
+    }
+  ]
+}

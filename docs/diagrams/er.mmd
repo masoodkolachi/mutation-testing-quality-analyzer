@@ -1,0 +1,40 @@
+classDiagram
+  class Mutant {
+    int id
+    str file
+    int line
+    str function
+    str operator
+    str description
+    str original_line
+    str mutated_line
+    str status
+    list killed_by
+    float duration
+    str detail
+  }
+  class AnalysisResult {
+    dict meta
+    dict baseline
+    list skipped_files
+    list all_tests
+    list mutants
+  }
+  class Baseline {
+    float duration
+    int tests
+    list test_ids
+    dict coverage
+  }
+  class Summary {
+    dict overall
+    dict by_file
+    dict by_operator
+    dict by_function
+    list weak_functions
+    list survivors
+    list tests_that_killed_nothing
+  }
+  AnalysisResult "1" o-- "many" Mutant
+  AnalysisResult "1" *-- "1" Baseline
+  AnalysisResult "1" --> "1" Summary : summarize()

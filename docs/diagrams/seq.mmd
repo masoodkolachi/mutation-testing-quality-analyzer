@@ -1,0 +1,27 @@
+sequenceDiagram
+  actor U as User
+  participant C as cli.py
+  participant R as runner.py
+  participant M as mutators.py
+  participant P as pytest (private copy)
+  participant S as scoring.py
+  participant H as report.py
+  U->>C: run --source shop --tests tests
+  C->>R: analyze(...)
+  R->>P: baseline run (with coverage)
+  P-->>R: pass / fail, time, tests, coverage
+  alt baseline not green
+    R-->>C: AnalyzerError (exit code 2)
+  end
+  R->>M: generate mutants for each source file
+  M-->>R: list of mutants (one change each)
+  loop every mutant (parallel workers)
+    R->>P: write mutated file, run tests with timeout
+    P-->>R: exit code, failed tests, time
+    R->>R: classify killed / survived / timeout / error
+  end
+  R-->>C: result
+  C->>H: write_reports(result)
+  H->>S: summarize(result)
+  S-->>H: score, per file / operator / function, survivors
+  H-->>U: report.html, results.json, summary.txt

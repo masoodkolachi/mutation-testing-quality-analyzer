@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "TC-A01",
+    "req": "FR-14",
+    "technique": "Positive",
+    "title": "Developer: coverage looks great but the report exposes weak tests",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "coverage=97.33% mutation score=55.32%"
+    ],
+    "failure": "",
+    "node": "tests/acceptance/test_uat.py::test_developer_sees_hidden_weakness"
+  },
+  {
+    "id": "TC-A02",
+    "req": "FR-11",
+    "technique": "Positive",
+    "title": "QA engineer: report points to specific weak places",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "weakest: ['shop/inventory.py::Inventory.low_stock', 'shop/inventory.py::Inventory.__init__', 'shop/pricing.py::is_wholesale_customer', 'shop/pricing.py::line_total']"
+    ],
+    "failure": "",
+    "node": "tests/acceptance/test_uat.py::test_qa_engineer_finds_dead_tests_and_weak_functions"
+  },
+  {
+    "id": "TC-A03",
+    "req": "FR-10",
+    "technique": "Positive",
+    "title": "Student: writing tests for survivors raises the mutation score",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "before 55.32% (42 survived) -> after 96.81% (3 survived)"
+    ],
+    "failure": "",
+    "node": "tests/acceptance/test_uat.py::test_student_improves_tests_and_score_rises"
+  },
+  {
+    "id": "TC-A04",
+    "req": "FR-16",
+    "technique": "BVA",
+    "title": "Team lead: score threshold blocks weak suites and passes strong ones",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "weak 55.32% < 80 -> blocked; improved 96.81% >= 80 -> passes"
+    ],
+    "failure": "",
+    "node": "tests/acceptance/test_uat.py::test_team_lead_uses_threshold_as_release_gate"
+  },
+  {
+    "id": "TC-A05",
+    "req": "FR-12",
+    "technique": "Positive",
+    "title": "Educator: each mutant shows what changed and where",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "94 mutants all described"
+    ],
+    "failure": "",
+    "node": "tests/acceptance/test_uat.py::test_educator_can_read_a_mutant"
+  },
+  {
+    "id": "TC-I01",
+    "req": "FR-07",
+    "technique": "Positive",
+    "title": "A thorough test suite gets a perfect score",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.406,
+    "notes": [
+      "6 mutants, killed=6, survived=0, score=100.0"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_strong_tests_kill_everything"
+  },
+  {
+    "id": "TC-I02",
+    "req": "FR-11",
+    "technique": "Positive",
+    "title": "A weak test suite leaves identifiable survivors",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.275,
+    "notes": [
+      "survivors: [('return a + b', 'return a - b'), ('return age >= 18', 'return age > 18'), ('return age >= 18', 'return age >= 19')]"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_weak_tests_leave_survivors"
+  },
+  {
+    "id": "TC-I03",
+    "req": "FR-06",
+    "technique": "Negative",
+    "title": "Failing baseline stops the analysis",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.302,
+    "notes": [],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_baseline_failure_aborts"
+  },
+  {
+    "id": "TC-I04",
+    "req": "FR-06",
+    "technique": "Negative",
+    "title": "Empty tests folder",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.333,
+    "notes": [],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_no_tests_collected"
+  },
+  {
+    "id": "TC-I05",
+    "req": "FR-17",
+    "technique": "Negative",
+    "title": "Invalid inputs give a clear error",
+    "runs": 3,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.002,
+    "notes": [],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_invalid_inputs"
+  },
+  {
+    "id": "TC-I06",
+    "req": "NFR-02",
+    "technique": "Positive",
+    "title": "The user's files are never modified and temp folders are removed",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.342,
+    "notes": [
+      "2 files hashed, leftover temp dirs: 0"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_original_files_untouched_and_temp_cleaned"
+  },
+  {
+    "id": "TC-I07",
+    "req": "FR-09",
+    "technique": "Negative",
+    "title": "A mutant that creates an infinite loop is classified as timeout",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 2.912,
+    "notes": [
+      "statuses: ['killed', 'killed', 'killed', 'killed', 'timeout', 'killed', 'killed']"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_hanging_mutant_is_timeout"
+  },
+  {
+    "id": "TC-I08",
+    "req": "FR-08",
+    "technique": "Negative",
+    "title": "A mutant that breaks the import is classified as error and not scored",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.466,
+    "notes": [
+      "errors=1 valid=5 total=6"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_import_breaking_mutant_is_error"
+  },
+  {
+    "id": "TC-I09",
+    "req": "FR-11",
+    "technique": "Positive",
+    "title": "Killing tests are recorded and tests that kill nothing are listed",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.202,
+    "notes": [
+      "kills={'tests.test_calc::test_adult_boundary': 4, 'tests.test_calc::test_add': 2} dead=['tests.test_calc::test_decorative']"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_killed_by_and_dead_tests"
+  },
+  {
+    "id": "TC-I10",
+    "req": "FR-16",
+    "technique": "Positive",
+    "title": "--max-mutants sampling is reproducible for the same seed",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 3.551,
+    "notes": [
+      "seed7=[1, 2, 3, 4, 6] seed8=[1, 2, 3, 4, 5]"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_sampling_is_reproducible"
+  },
+  {
+    "id": "TC-I11",
+    "req": "FR-16",
+    "technique": "Positive",
+    "title": "Parallel runs give the same classification as a single worker",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 3.559,
+    "notes": [
+      "6 mutants compared"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_workers_do_not_change_results"
+  },
+  {
+    "id": "TC-I12",
+    "req": "FR-15",
+    "technique": "Positive",
+    "title": "Coverage is measured alongside the score",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.933,
+    "notes": [
+      "coverage=100.0"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_coverage_is_reported"
+  },
+  {
+    "id": "TC-I13",
+    "req": "FR-02",
+    "technique": "Negative",
+    "title": "A source file with a syntax error is reported while other files are analysed",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.226,
+    "notes": [
+      "skipped=[('src/broken.py', 'syntax error: invalid syntax (line 1)')]"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_broken_file_does_not_stop_run"
+  },
+  {
+    "id": "TC-I14",
+    "req": "NFR-04",
+    "technique": "Negative",
+    "title": "Report files are created and cannot be broken by hostile text in the code",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.73,
+    "notes": [
+      "files: ['report.html', 'results.json', 'summary.txt']; closing tags in html: 2"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_pipeline.py::test_reports_written_and_html_safe"
+  },
+  {
+    "id": "TC-I15",
+    "req": "FR-01",
+    "technique": "Positive",
+    "title": "One command produces the full report",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.298,
+    "notes": [
+      "exit=0, files=['report.html', 'results.json', 'summary.txt']"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_run_writes_report"
+  },
+  {
+    "id": "TC-I16",
+    "req": "FR-16",
+    "technique": "BVA",
+    "title": "--fail-under works as a quality gate",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 2.59,
+    "notes": [
+      "weak exit=3, strong exit=0"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_fail_under"
+  },
+  {
+    "id": "TC-I17",
+    "req": "FR-17",
+    "technique": "Negative",
+    "title": "Wrong path gives exit code 2 and a readable message, not a traceback",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.073,
+    "notes": [
+      "exit=2 stderr=error: Source path not found: /tmp/pytest-of-root/pytest-13/test_cli_bad_path_ex"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_bad_path_exit_2"
+  },
+  {
+    "id": "TC-I18",
+    "req": "FR-01",
+    "technique": "Positive",
+    "title": "list shows mutants without running any tests",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.071,
+    "notes": [
+      "6 mutants in 1 file(s)"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_list_does_not_run_tests"
+  },
+  {
+    "id": "TC-I19",
+    "req": "FR-03",
+    "technique": "EP",
+    "title": "--operators limits the run to chosen operators",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.743,
+    "notes": [
+      "operators in report: {'ROR'}"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_operator_filter"
+  },
+  {
+    "id": "TC-I20",
+    "req": "FR-17",
+    "technique": "Positive",
+    "title": "--version prints the version",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.088,
+    "notes": [],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_version"
+  },
+  {
+    "id": "TC-I21",
+    "req": "FR-14",
+    "technique": "Positive",
+    "title": "JSON and text outputs contain the agreed fields",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.515,
+    "notes": [
+      "top-level keys ['baseline', 'hints', 'meta', 'mutants', 'skipped_files', 'summary']; mutant keys ok=True"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_result_files_have_expected_content"
+  },
+  {
+    "id": "TC-I22",
+    "req": "NFR-05",
+    "technique": "Positive",
+    "title": "The tool needs nothing beyond Python and pytest to run",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.023,
+    "notes": [
+      "non-stdlib imports: []"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_runtime_uses_only_standard_library"
+  },
+  {
+    "id": "TC-I23",
+    "req": "FR-17",
+    "technique": "Positive",
+    "title": "main() returns the documented exit codes when called directly",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.154,
+    "notes": [
+      "exit codes: 0, 0, 2"
+    ],
+    "failure": "",
+    "node": "tests/integration/test_cli.py::test_cli_main_in_process"
+  },
+  {
+    "id": "TC-S01",
+    "req": "FR-12",
+    "technique": "Positive",
+    "title": "Dashboard opens from disk with no script errors and no network calls",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.108,
+    "notes": [
+      "errors=[], external requests=[]"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_loads_offline_without_errors"
+  },
+  {
+    "id": "TC-S02",
+    "req": "FR-12",
+    "technique": "Positive",
+    "title": "Summary cards show the same numbers as results.json",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.218,
+    "notes": [
+      "cards on page: {'Mutation score': '55.32%', 'Line+branch coverage': '97.33%', 'Total mutants': '94', 'Killed': '52', 'Survived': '42', 'Timeout': '0', 'Errors': '0'}"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_cards_match_json"
+  },
+  {
+    "id": "TC-S03",
+    "req": "FR-12",
+    "technique": "Positive",
+    "title": "Charts and tables are rendered",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.158,
+    "notes": [
+      "svg paths=2, file bars=2, operator bars=6"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_charts_drawn"
+  },
+  {
+    "id": "TC-S04",
+    "req": "FR-13",
+    "technique": "EP",
+    "title": "Status filter shows only the selected status",
+    "runs": 2,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.218,
+    "notes": [
+      "killed: 52 rows shown (JSON says 52)",
+      "survived: 42 rows shown (JSON says 42)"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_status_filter"
+  },
+  {
+    "id": "TC-S05",
+    "req": "FR-13",
+    "technique": "Positive",
+    "title": "Operator filter and text search combine",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.156,
+    "notes": [
+      "8 rows after filters"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_search_and_operator_filter"
+  },
+  {
+    "id": "TC-S06",
+    "req": "FR-13",
+    "technique": "Positive",
+    "title": "Clicking a mutant row shows the code change and a suggestion",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.197,
+    "notes": [
+      "\treturn None instead of the computed value | - return self.items[sku] | + return None | Suggestion: Assert on the returned value itself, not only that the call "
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_row_expands_with_diff"
+  },
+  {
+    "id": "TC-S07",
+    "req": "NFR-04",
+    "technique": "Negative",
+    "title": "Code containing HTML or script text is shown as text, never executed",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.018,
+    "notes": [
+      "__pwned=None, img elements in table=0"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_escapes_hostile_code"
+  },
+  {
+    "id": "TC-S08",
+    "req": "FR-12",
+    "technique": "BVA",
+    "title": "A perfect suite shows friendly empty states instead of blank tables",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.31,
+    "notes": [
+      "Every function has a 100% score."
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_empty_states"
+  },
+  {
+    "id": "TC-S09",
+    "req": "NFR-01",
+    "technique": "BVA",
+    "title": "Dashboard is usable on a narrow screen",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.116,
+    "notes": [
+      "scrollWidth=375 at viewport 375"
+    ],
+    "failure": "",
+    "node": "tests/system/test_dashboard.py::test_dashboard_mobile_width"
+  },
+  {
+    "id": "TC-S10",
+    "req": "NFR-03",
+    "technique": "Positive",
+    "title": "Sample project analysis finishes within 60 seconds",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "17.0 s wall time"
+    ],
+    "failure": "",
+    "node": "tests/system/test_sample_project.py::test_sample_run_time"
+  },
+  {
+    "id": "TC-S11",
+    "req": "NFR-03",
+    "technique": "BVA",
+    "title": "Mutant generation stays fast on a large file",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 1.801,
+    "notes": [
+      "1874 lines -> 4500 mutants in 1.8s"
+    ],
+    "failure": "",
+    "node": "tests/system/test_sample_project.py::test_generation_speed_on_large_file"
+  },
+  {
+    "id": "TC-S12",
+    "req": "FR-10",
+    "technique": "Positive",
+    "title": "Score in results.json agrees with its own counts",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "stored=55.32 recomputed=55.32 total=94 listed=94"
+    ],
+    "failure": "",
+    "node": "tests/system/test_sample_project.py::test_sample_result_consistency"
+  },
+  {
+    "id": "TC-S13",
+    "req": "NFR-02",
+    "technique": "Positive",
+    "title": "Sample project source is identical after a full run",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/system/test_sample_project.py::test_sample_original_untouched"
+  },
+  {
+    "id": "TC-U01",
+    "req": "FR-03",
+    "technique": "Positive",
+    "title": "Arithmetic operator replacement",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "1 AOR mutant(s): ['return a - b']"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_aor_replaces_arithmetic"
+  },
+  {
+    "id": "TC-U02",
+    "req": "FR-03",
+    "technique": "EP",
+    "title": "Relational operator replacement for each operator class",
+    "runs": 6,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.002,
+    "notes": [
+      "< -> ['<=', '>=']",
+      "<= -> ['<', '>']",
+      "> -> ['<=', '>=']",
+      ">= -> ['<', '>']",
+      "== -> ['!=']",
+      "!= -> ['==']"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_ror_all_relational_operators"
+  },
+  {
+    "id": "TC-U03",
+    "req": "FR-03",
+    "technique": "Positive",
+    "title": "Logical operator replacement",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_lor_swaps_and_or"
+  },
+  {
+    "id": "TC-U04",
+    "req": "FR-03",
+    "technique": "Positive",
+    "title": "Condition negation on if, while and ternary",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "3 CNO mutants"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_cno_if_while_ternary"
+  },
+  {
+    "id": "TC-U05",
+    "req": "FR-03",
+    "technique": "Positive",
+    "title": "Return value replacement rules",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_rvr_rules"
+  },
+  {
+    "id": "TC-U06",
+    "req": "FR-03",
+    "technique": "Positive",
+    "title": "Constant replacement for int, float, bool and str",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_crp_rules"
+  },
+  {
+    "id": "TC-U07",
+    "req": "FR-03",
+    "technique": "EP",
+    "title": "Only selected operators are used",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "4 mutants, operators ['ROR']"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_operator_filter"
+  },
+  {
+    "id": "TC-U08",
+    "req": "FR-03",
+    "technique": "Negative",
+    "title": "Unknown operator name",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_unknown_operator_rejected"
+  },
+  {
+    "id": "TC-U09",
+    "req": "FR-02",
+    "technique": "BVA",
+    "title": "Empty and near-empty source files",
+    "runs": 4,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_empty_like_sources"
+  },
+  {
+    "id": "TC-U10",
+    "req": "FR-05",
+    "technique": "Positive",
+    "title": "Docstrings are left alone",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_docstrings_not_mutated"
+  },
+  {
+    "id": "TC-U11",
+    "req": "FR-05",
+    "technique": "Positive",
+    "title": "Lines marked pragma: no mutate are skipped",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_pragma_no_mutate"
+  },
+  {
+    "id": "TC-U12",
+    "req": "FR-05",
+    "technique": "Positive",
+    "title": "Text parts of f-strings are not mutated",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_fstring_text_not_mutated"
+  },
+  {
+    "id": "TC-U13",
+    "req": "FR-04",
+    "technique": "Positive",
+    "title": "Identical mutants are generated only once",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "1 mutant(s)"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_duplicate_mutants_removed"
+  },
+  {
+    "id": "TC-U14",
+    "req": "FR-04",
+    "technique": "Positive",
+    "title": "Every mutant compiles and differs from the original",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.036,
+    "notes": [
+      "94 mutants checked"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_every_mutant_is_valid_and_different"
+  },
+  {
+    "id": "TC-U15",
+    "req": "NFR-02",
+    "technique": "Positive",
+    "title": "Same input gives the same mutants in the same order",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_ids_are_deterministic"
+  },
+  {
+    "id": "TC-U16",
+    "req": "FR-02",
+    "technique": "Negative",
+    "title": "A file with a syntax error is skipped and reported",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "skipped: [('broken.py', 'syntax error: invalid syntax (line 1)')]"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_syntax_error_reported"
+  },
+  {
+    "id": "TC-U17",
+    "req": "FR-04",
+    "technique": "Positive",
+    "title": "Mutants record the enclosing function or method",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_function_names"
+  },
+  {
+    "id": "TC-U18",
+    "req": "FR-03",
+    "technique": "Positive",
+    "title": "Augmented assignment is treated as arithmetic",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_augmented_assignment"
+  },
+  {
+    "id": "TC-U19",
+    "req": "FR-03",
+    "technique": "BVA",
+    "title": "Chained comparison mutates each operator separately",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_chained_comparison"
+  },
+  {
+    "id": "TC-U20",
+    "req": "FR-01",
+    "technique": "EP",
+    "title": "Source discovery skips tests, conftest and caches",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "['app/a.py']"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_find_source_files_filters"
+  },
+  {
+    "id": "TC-U21",
+    "req": "FR-01",
+    "technique": "BVA",
+    "title": "Project that lives inside a parent folder called \"tests\"",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [
+      "found 1 file(s)"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_source_inside_folder_named_tests"
+  },
+  {
+    "id": "TC-U22",
+    "req": "FR-10",
+    "technique": "Positive",
+    "title": "Mutation score formula",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "score(8,2,0) = 80.0"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_score_formula"
+  },
+  {
+    "id": "TC-U23",
+    "req": "FR-10",
+    "technique": "BVA",
+    "title": "Mutation score boundaries",
+    "runs": 4,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_score_boundaries"
+  },
+  {
+    "id": "TC-U24",
+    "req": "FR-10",
+    "technique": "Positive",
+    "title": "Errors are not valid mutants, timeouts count as not killed",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "valid=9 score=66.67 total=12"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_errors_excluded_timeouts_not_killed"
+  },
+  {
+    "id": "TC-U25",
+    "req": "FR-08",
+    "technique": "EP",
+    "title": "Mapping of pytest exit codes to mutant status",
+    "runs": 6,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.001,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_classify"
+  },
+  {
+    "id": "TC-U26",
+    "req": "FR-11",
+    "technique": "Positive",
+    "title": "Grouping by file/operator/function, weak tests and hints",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "by_file={'a.py': 50.0, 'b.py': 50.0} weak=['t3']"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_summarize_groups_and_weak_tests"
+  },
+  {
+    "id": "TC-U27",
+    "req": "FR-09",
+    "technique": "Negative",
+    "title": "A test that never finishes is stopped at the timeout",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 2.006,
+    "notes": [
+      "timed_out=True, returned after 2.0s"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_runner.py::test_run_pytest_kills_hung_test"
+  },
+  {
+    "id": "TC-U28",
+    "req": "FR-08",
+    "technique": "Positive",
+    "title": "Failed test names are collected from the run",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.314,
+    "notes": [
+      "rc=1 failed=['test_x::test_bad'] total=2"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_runner.py::test_run_pytest_reports_failed_ids"
+  },
+  {
+    "id": "TC-U29",
+    "req": "FR-02",
+    "technique": "Positive",
+    "title": "File that starts with a module docstring is handled",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "4 mutants"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_module_docstring_with_code"
+  },
+  {
+    "id": "TC-U30",
+    "req": "FR-04",
+    "technique": "BVA",
+    "title": "Two identical top-level statements are mutated at the correct place",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "mutated source: 'X = 1\\nY = 0\\nX = 2'"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_identical_statements_mutate_the_right_one"
+  },
+  {
+    "id": "TC-U31",
+    "req": "FR-12",
+    "technique": "Positive",
+    "title": "A change inside a very long statement is shown with only nearby context",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.008,
+    "notes": [
+      "original: ...2': 12, 'key_number_13': 13, 'key_number_14': 14, 'key_number_15': 15, 'k..."
+    ],
+    "failure": "",
+    "node": "tests/unit/test_mutators.py::test_long_statement_diff_is_shortened"
+  },
+  {
+    "id": "TC-U32",
+    "req": "FR-11",
+    "technique": "EP",
+    "title": "Every mutation operator has an improvement hint",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_hints_cover_every_operator"
+  },
+  {
+    "id": "TC-U33",
+    "req": "FR-10",
+    "technique": "Positive",
+    "title": "Overall counts are exactly the numbers that went in",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "{'total': 10, 'valid': 9, 'killed': 4, 'survived': 3, 'timeout': 2, 'error': 1, 'score': 44.44, 'score_timeouts_as_killed': 66.67}"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_summary_counts_exact"
+  },
+  {
+    "id": "TC-U34",
+    "req": "FR-11",
+    "technique": "BVA",
+    "title": "Weakest functions come first, fully killed functions are left out, coverage is attached to the right file",
+    "runs": 1,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0.0,
+    "notes": [
+      "['a.py::zero', 'a.py::half']"
+    ],
+    "failure": "",
+    "node": "tests/unit/test_scoring.py::test_summary_weak_function_order_and_coverage_match"
+  }
+]

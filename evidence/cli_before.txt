@@ -1,0 +1,71 @@
+MUTATION TESTING SUMMARY
+============================================================
+Baseline tests         : 20 (all passing)
+Total mutants          : 94
+  killed               : 52
+  survived             : 42
+  timeout              : 0
+  error                : 0
+Valid mutants          : 94
+MUTATION SCORE         : 55.32%
+Line+branch coverage   : 97.33%
+
+By file:
+  shop/inventory.py                 52.38%  (11/21)  coverage 100.0%
+  shop/pricing.py                   56.16%  (41/73)  coverage 95.83%
+
+By operator:
+  CNO Condition negation        100.0%  (10/10)
+  RVR Return value              76.47%  (13/17)
+  CRP Constant replacement       30.3%  (10/33)
+  ROR Relational operator       54.17%  (13/24)
+  AOR Arithmetic operator       66.67%  (6/9)
+  LOR Logical operator            0.0%  (0/1)
+
+Surviving mutants (42):
+  #4    shop/inventory.py:24 [RVR] Inventory.remove: return self.items[sku]  ->  return None
+  #6    shop/inventory.py:30 [RVR] Inventory.low_stock: return sorted((s for s, q in self.items.items() if q <= self.low_stock_level))  ->  return None
+  #8    shop/inventory.py:9 [CRP] Inventory.__init__: def __init__(self, low_stock_level=5):  ->  def __init__(self, low_stock_level=6):
+  #12   shop/inventory.py:21 [ROR] Inventory.remove: if quantity > have:  ->  if quantity >= have:
+  #15   shop/inventory.py:14 [CRP] Inventory.add: if quantity <= 0:  ->  if quantity <= 1:
+  #16   shop/inventory.py:20 [CRP] Inventory.remove: have = self.items.get(sku, 0)  ->  have = self.items.get(sku, 1)
+  #17   shop/inventory.py:27 [CRP] Inventory.stock: return self.items.get(sku, 0)  ->  return self.items.get(sku, 1)
+  #18   shop/inventory.py:15 [CRP] Inventory.add: raise ValueError('quantity must be positive')  ->  raise ValueError('XXquantity must be positiveXX')
+  #20   shop/inventory.py:30 [ROR] Inventory.low_stock: return sorted((s for s, q in self.items.items() if q <= self.low_stock_level))  ->  return sorted((s for s, q in self.items.items() if q < self.low_stock_level))
+  #21   shop/inventory.py:30 [ROR] Inventory.low_stock: return sorted((s for s, q in self.items.items() if q <= self.low_stock_level))  ->  return sorted((s for s, q in self.items.items() if q > self.low_stock_level))
+  #23   shop/pricing.py:4 [CRP] <module>: FREE_SHIPPING_LIMIT = 100  ->  FREE_SHIPPING_LIMIT = 101
+  #30   shop/pricing.py:10 [ROR] discount_rate: if quantity < 0:  ->  if quantity <= 0:
+  #32   shop/pricing.py:12 [ROR] discount_rate: if quantity >= 100:  ->  if quantity > 100:
+  #34   shop/pricing.py:13 [RVR] discount_rate: return 0.2  ->  return None
+  #35   shop/pricing.py:14 [ROR] discount_rate: if quantity >= 50:  ->  if quantity > 50:
+  #38   shop/pricing.py:16 [ROR] discount_rate: if quantity >= 10:  ->  if quantity > 10:
+  #42   shop/pricing.py:10 [CRP] discount_rate: if quantity < 0:  ->  if quantity < 1:
+  #43   shop/pricing.py:12 [CRP] discount_rate: if quantity >= 100:  ->  if quantity >= 101:
+  #44   shop/pricing.py:13 [CRP] discount_rate: return 0.2  ->  return 1.2
+  #45   shop/pricing.py:14 [CRP] discount_rate: if quantity >= 50:  ->  if quantity >= 51:
+  #47   shop/pricing.py:16 [CRP] discount_rate: if quantity >= 10:  ->  if quantity >= 11:
+  #48   shop/pricing.py:17 [CRP] discount_rate: return 0.05  ->  return 1.05
+  #49   shop/pricing.py:11 [CRP] discount_rate: raise ValueError('quantity cannot be negative')  ->  raise ValueError('XXquantity cannot be negativeXX')
+  #52   shop/pricing.py:23 [ROR] line_total: if unit_price < 0:  ->  if unit_price <= 0:
+  #55   shop/pricing.py:23 [CRP] line_total: if unit_price < 0:  ->  if unit_price < 1:
+  #56   shop/pricing.py:26 [AOR] line_total: return round(gross * (1 - discount_rate(quantity)), 2)  ->  return round(gross / (1 - discount_rate(quantity)), 2)
+  #57   shop/pricing.py:26 [CRP] line_total: return round(gross * (1 - discount_rate(quantity)), 2)  ->  return round(gross * (1 - discount_rate(quantity)), 3)
+  #58   shop/pricing.py:24 [CRP] line_total: raise ValueError('price cannot be negative')  ->  raise ValueError('XXprice cannot be negativeXX')
+  #59   shop/pricing.py:26 [AOR] line_total: return round(gross * (1 - discount_rate(quantity)), 2)  ->  return round(gross * (1 + discount_rate(quantity)), 2)
+  #63   shop/pricing.py:30 [CRP] add_tax: return round(amount * (1 + TAX_RATE), 2)  ->  return round(amount * (1 + TAX_RATE), 3)
+  #68   shop/pricing.py:35 [ROR] shipping_cost: if order_total >= FREE_SHIPPING_LIMIT:  ->  if order_total > FREE_SHIPPING_LIMIT:
+  #78   shop/pricing.py:45 [RVR] apply_coupon: return max(total - 5, 0)  ->  return None
+  #80   shop/pricing.py:44 [CRP] apply_coupon: if code == 'WELCOME':  ->  if code == 'XXWELCOMEXX':
+  #82   shop/pricing.py:43 [CRP] apply_coupon: return round(total * 0.9, 2)  ->  return round(total * 0.9, 3)
+  #83   shop/pricing.py:45 [AOR] apply_coupon: return max(total - 5, 0)  ->  return max(total + 5, 0)
+  #84   shop/pricing.py:45 [CRP] apply_coupon: return max(total - 5, 0)  ->  return max(total - 5, 1)
+  #86   shop/pricing.py:45 [CRP] apply_coupon: return max(total - 5, 0)  ->  return max(total - 6, 0)
+  #88   shop/pricing.py:50 [LOR] is_wholesale_customer: return orders_per_year >= 12 and total_spent > 5000  ->  return orders_per_year >= 12 or total_spent > 5000
+  #89   shop/pricing.py:50 [ROR] is_wholesale_customer: return orders_per_year >= 12 and total_spent > 5000  ->  return orders_per_year > 12 and total_spent > 5000
+  #91   shop/pricing.py:50 [ROR] is_wholesale_customer: return orders_per_year >= 12 and total_spent > 5000  ->  return orders_per_year >= 12 and total_spent >= 5000
+  ... and 2 more (see report.html)
+
+Tests that killed no mutant:
+  tests.test_pricing::test_coupon_welcome_runs
+
+Dashboard written to reports/sample_before/report.html

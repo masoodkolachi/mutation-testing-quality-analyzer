@@ -1,0 +1,23 @@
+First full execution of the unit and integration suites (before any fixes)
+Date: 2026-11-22
+
+Unit suite:   1 failed, 43 passed
+  FAILED tests/unit/test_mutators.py::test_source_inside_folder_named_tests
+  assert 0 == 1   (find_source_files returned an empty list)
+
+Integration suite: 1 failed, 21 passed
+  FAILED tests/integration/test_pipeline.py::test_coverage_is_reported
+  assert (None is not None)   (coverage percent was None)
+
+First execution of the system and acceptance suites
+  FAILED tests/system/test_dashboard.py::test_dashboard_cards_match_json
+    KeyError: 'Mutation score'   (test script read the CSS-uppercased text)
+  FAILED tests/system/test_dashboard.py::test_dashboard_mobile_width
+    assert 553 <= 400            (page scrolls sideways at 375 px width)
+  FAILED tests/system/test_sample_project.py::test_generation_speed_on_large_file
+    assert (552.2 < 30)          (1500-line file took 552 s to generate mutants)
+  3 failed, 16 passed in 594.63s
+
+Regression found while fixing the speed problem (caught by the system suite fixture, not by a unit test):
+  RuntimeError: internal error: cannot locate statement in unparsed source
+  (module docstrings are written differently by ast.unparse when the statement is unparsed alone)

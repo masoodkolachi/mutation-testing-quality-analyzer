@@ -1,0 +1,9 @@
+flowchart LR
+  U([User / CI]) -->|command line| CLI[cli.py<br/>argument parsing, exit codes]
+  CLI --> RUN[runner.py<br/>baseline, isolated copies, pytest, classification]
+  RUN -->|source files| MUT[mutators.py<br/>AST parsing, 6 operators, mutants]
+  RUN -->|runs| PT[(pytest + coverage<br/>in a private project copy)]
+  RUN -->|result dict| SC[scoring.py<br/>mutation score, weak tests, hints]
+  SC --> REP[report.py<br/>HTML dashboard, JSON, text]
+  REP --> OUT[/report.html<br/>results.json<br/>summary.txt/]
+  CLI --> REP
