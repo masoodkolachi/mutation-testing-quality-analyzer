@@ -81,7 +81,6 @@ mutation_analyzer/   the tool
   cli.py             command line
 sample_project/      example code with weak (tests/) and improved (tests_extra/) suites
 tests/               the tool's own tests: unit, integration, system, acceptance
-docs/                design notes and GitHub workflow
 evidence/            test run logs, screenshots, defect log source data
 reports/             real analyzer output for the sample project and for the tool itself
 ```
